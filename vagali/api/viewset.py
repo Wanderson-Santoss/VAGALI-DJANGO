@@ -1,9 +1,10 @@
+# Correção do seu ViewSet
 from rest_framework import viewsets
+from .api import serializers
+from .models import Demanda # Importa o modelo Demanda
 
-from vagali.api import serializers
-
-from vagali import models
-
-class VagaliViewset(viewsets.ModelViewSet):
-    serializer_class = serializers.VagaliSerializers
-    queryset = models.Vagali.objects.all()
+class DemandaViewSet(viewsets.ModelViewSet):
+    # O serializer que criamos para o modelo Demanda
+    serializer_class = serializers.DemandaSerializer 
+    # O conjunto de dados que a API gerenciará
+    queryset = Demanda.objects.all()

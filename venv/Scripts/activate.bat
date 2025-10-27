@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\Users\GON0165816\Documents\VAGALI-COMREST\Plataforma-Vagali\venv
+set VIRTUAL_ENV=W:\ULTIMO\VAGALI-DJANGO\venv
 
 if not defined PROMPT set PROMPT=$P$G
 
