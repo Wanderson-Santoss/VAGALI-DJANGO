@@ -33,7 +33,7 @@
             <li class="nav-item dropdown fw-bold">
                 <a href="#" class="nav-link dropdown-toggle" id="userMenuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                     <i class="me-2 bi bi-person-circle"></i> 
-                    {{ user.email|default:'Meu Perfil' }} 
+                    {{ user.nome|default:'Meu Perfil' }} 
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="userMenuDropdown">
                     <li><a class="dropdown-item" href="{% url 'perfil' %}"><i class="bi bi-person-fill me-2"></i> Ver Perfil</a></li>

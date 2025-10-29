@@ -368,13 +368,18 @@
         </div>
     </section>
 </main>
-{% block scripts_extra %}
-    <script src="{% static 'main/js/utils-api-form.js' %}"></script>
-    
-    <script src="{% static 'main/js/scripts.js' %}"></script>  <script src="{% static 'main/js/demanda-crud.js' %}"></script> 
-    <script src="{% static 'main/js/api-cards.js' %}"></script>
+{% endblock content %}  
 
-    <script src="{% static 'main/js/card-filters.js' %}"></script> 
-    <script src="{% static 'main/js/carousel-custom.js' %}"></script>
-    <script src="{% static 'main/js/chat-bot.js' %}"></script>  {% endblock %}
-{% endblock %}
+{% block scripts_extra %}
+    <script src="{% static 'main/js/utils-api-form.js' %}"></script>
+    
+    <script src="{% static 'main/js/scripts.js' %}"></script>  
+
+    <script src="{% static 'main/js/api-cards.js' %}"></script>
+    
+    <script src="{% static 'main/js/card-filters.js' %}"></script> 
+
+    <script src="{% static 'main/js/carousel-custom.js' %}"></script>
+    <script src="{% static 'main/js/chat-bot.js' %}"></script> 
+
+    {% endblock scripts_extra %}
